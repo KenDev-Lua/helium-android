@@ -31,7 +31,12 @@ outputs:
 runs:
   using: composite
   steps:
+    # During the prep job, the Docker image tarball was just exported by
+    # docker/build-push-action to /tmp. The artifact is uploaded for later
+    # jobs, but is not downloadable through the run artifact API until the
+    # current job finishes. Load the local tarball directly in this job.
     - name: Download builder image
+      if: inputs.prepare-only != 'true'
       uses: actions/download-artifact@v4
       with:
         name: docker-image-${{ inputs.arch }}
