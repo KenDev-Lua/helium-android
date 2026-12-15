@@ -13,3 +13,7 @@ enable_vr = false
 enable_arcore = false
 enable_cardboard = false
 enable_openxr = false
+
+# Settings WebUI depends on extensions/common even when the browser's
+# extension UI is not enabled. Chromium requires its platform-neutral core.
+enable_extensions_core = true
