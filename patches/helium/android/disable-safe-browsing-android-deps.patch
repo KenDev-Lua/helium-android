@@ -5,7 +5,7 @@
 
 --- a/chrome/browser/safe_browsing/BUILD.gn
 +++ b/chrome/browser/safe_browsing/BUILD.gn
-@@ -113,19 +113,5 @@ static_library("safe_browsing") {
+@@ -113,21 +113,5 @@ static_library("safe_browsing") {
    # Note: is_android is not equivalent to safe_browsing_mode == 2.
    # Sources and dependencies added to this block must not depend on anything
    # requiring safe_browsing_mode != 0.
