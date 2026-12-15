@@ -1,3 +1,4 @@
 helium/android/change-android-branding.patch
 helium/android/fix-safe-browsing-circular-includes.patch
 helium/android/disable-safe-browsing-android-deps.patch
+helium/android/allow-settings-mojom-on-android.patch
