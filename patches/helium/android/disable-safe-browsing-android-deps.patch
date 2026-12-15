@@ -5,10 +5,7 @@
 
 --- a/chrome/browser/safe_browsing/BUILD.gn
 +++ b/chrome/browser/safe_browsing/BUILD.gn
-@@ -113,18 +113,6 @@ static_library("safe_browsing") {
-   # Note: is_android is not equivalent to safe_browsing_mode == 2.
-   # Sources and dependencies added to this block must not depend on anything
-   # requiring safe_browsing_mode != 0.
+@@ -116,15 +116,0 @@ static_library("safe_browsing") {
 -  if (is_android) {
 -    deps += [
 -      "//chrome/browser/password_manager/android:utils",
@@ -24,5 +21,3 @@
 -    allow_circular_includes_from +=
 -        [ "//chrome/browser/ui/android/safe_browsing:safe_browsing" ]
 -  }
- 
-   if (is_chromeos) {
